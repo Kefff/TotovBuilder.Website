@@ -43,10 +43,10 @@ const fixedConfiguration = {
  * Then they are replaced by the values gotten from the API.
  */
 const updatableWebsiteConfiguration = {
-  bugReportUrl: import.meta.env.VITE_DISCORD_URL,
+  bugReportUrl: import.meta.env.VITE_BUG_REPORT_URL,
   cacheDuration: 3600,
   contactAddress: import.meta.env.VITE_CONTACT_ADDRESS,
-  discordUrl: import.meta.env.VITE_BUG_REPORT_URL,
+  discordUrl: import.meta.env.VITE_DISCORD_URL,
   endpointChangelog: 'data/changelog.json',
   endpointItems: 'data/items_{0}.json',
   endpointPresets: 'data/presets.json',

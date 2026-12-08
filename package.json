@@ -47,8 +47,8 @@
   },
   "name": "totov-builder",
   "scripts": {
-    "build-production": "npm run type-check && vite build --mode production && node scripts/postbuild.js",
-    "build-test": "npm run type-check && vite build --mode test && node scripts/postbuild.js",
+    "build-production": "npm run type-check && vite build --mode production && node scripts/postBuild.js",
+    "build-test": "npm run type-check && vite build --mode test && node scripts/postBuild.js",
     "dev": "vite",
     "lint": "eslint ./src/**",
     "serve": "vite preview",
